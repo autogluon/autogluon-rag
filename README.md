@@ -5,6 +5,7 @@
 # AutoGluon-RAG
 
 ## News
+- 2026/11: Now we support agentic RAG, refer to [Agentic RAG Quickstart](https://github.com/autogluon/autogluon-rag/blob/main/docs/tutorials/agentic/quickstart.md) for more details.
 - 2026/07: OPERA, our data pruning framework for efficient retrieval model finetuning, is accepted at COLM 2026 and released under [`projects/opera`](projects/opera).
 
 ## Overview
